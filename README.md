@@ -108,4 +108,4 @@ Aplicar modelos, técnicas y herramientas para asegurar la calidad en las etapas
 
 ## 📌 Acuerdos de Convivencia
 
-*(Espacio para agregar los acuerdos del grupo)*
+[Ver Acuerdos de Convivencia](Acuerdos%20de%20convivencia%20-%202026-1.pdf)
